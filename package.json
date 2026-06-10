@@ -1,0 +1,11 @@
+{
+    "name": "com.notteam.reactivedatabinder",
+    "displayName": "ReactiveDataBinder",
+    "version": "1.0.0",
+    "unity": "2021.3",
+    "description": "Легковесная реактивная система привязки данных (Data Binding) для Unity. Позволяет отслеживать изменения в обычных C#-классах без необходимости реализовывать INotifyPropertyChanged, наследоваться от MonoBehaviour или писать шаблонный (boilerplate) код событий.",
+    "author": {
+        "name": "Notteam",
+        "email": "iwan1234554321@gmail.com"
+    }
+}
